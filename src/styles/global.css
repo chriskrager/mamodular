@@ -184,6 +184,11 @@ form.lot .two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 @media (max-width: 560px) { form.lot .two { grid-template-columns: 1fr; } }
 .hp { position: absolute; left: -9999px; }
 
+/* announcement banner at the top of the home page */
+.news-banner { display: block; background: var(--orange-soft); text-align: center; text-decoration: none; font-family: var(--display); padding: 12px var(--gutter); }
+.news-banner span { font-weight: 600; text-decoration: underline; text-decoration-color: var(--orange-text); text-underline-offset: 0.18em; }
+.news-banner:hover span { text-decoration-thickness: 2px; }
+
 /* find your ma banner on the home page */
 .ma-banner { position: relative; display: block; text-decoration: none; background: var(--blue); }
 .ma-banner img { width: 100%; height: clamp(120px, 16vw, 220px); object-fit: cover; }
