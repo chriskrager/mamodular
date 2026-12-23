@@ -23,6 +23,7 @@ export interface Plan {
   floorplan?: string;
   floorplans?: { src: string; label: string }[];
   isAdu: boolean;
+  brochure?: { href: string; label: string };
 }
 
 const imgs = images as Record<string, { photos: string[]; plan: string | null }>;
@@ -98,6 +99,7 @@ export const housePlans: Plan[] = [
   },
   // Garwood: 2,200 sf, 2 stories, 4 bed / 4.5 bath, 4 modules.
   {
+    brochure: { href: '/downloads/3023-Garwood-Brochure.pdf', label: 'Download the 3023 Garwood brochure (PDF, 7 MB)' },
     slug: 'garwood', name: 'Garwood', line: 'Texas Mod', sf: 2200, beds: '4', baths: '4.5', stories: 2, modules: 4, isAdu: false,
     summary: 'An L-shaped two-story home with a bedroom suite on every level.',
     description: ['An L-shaped, two-story home built from four ma modules. The main level is an open kitchen, dining and living room along a wall of sliding glass, with a bedroom suite and powder room.', 'Upstairs are three more bedrooms, laundry and a second living area, with a covered balcony off the front. A rear deck makes room for outdoor dining and a plunge pool.'],

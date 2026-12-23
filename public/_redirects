@@ -13,3 +13,6 @@
 /portfolio_category/texas-mod/   /find-your-ma/    301
 /page_category/about-menu/       /about/          301
 /page_category/our-mods-menu/    /find-your-ma/   301
+
+# Short link printed on the 3023 Garwood jobsite sign (QR code). Keep it working; change the target if the file changes.
+/3023-garwood    /downloads/3023-Garwood-Brochure.pdf    302
